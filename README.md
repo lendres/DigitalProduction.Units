@@ -33,3 +33,5 @@ Demonstration project for the library and user interface components.
 DigitalProduction.Units 2.5.0 and DigitalProduction.Units.Maui 0.6.0 require .NET 10. The core library requires DigitalProduction.Net 0.13.0; the MAUI UI requires DigitalProduction.Maui.AppToolKit 0.14.0. Build with the .NET 10 SDK and default C# 14, plus corresponding MAUI workloads for the UI and demo.
 
 Earlier framework releases are no longer maintained.
+
+Units 3.0.0 and Units.Maui 0.7.0 require .NET 11 with default C# 15. Units 2.5.0 and Units.Maui 0.6.0 are the final .NET 10 versions and are no longer maintained. Android requires API 24 or later.
