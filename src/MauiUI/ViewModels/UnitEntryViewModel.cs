@@ -94,7 +94,7 @@ public partial class UnitEntryViewModel : ObservableObject
 		Name.Validations.Add(new IsNotDuplicateStringRule 
 		{
 			ValidationMessage		= "The value is already in use.",
-			Values					= [.. _unitConverter.UnitTable.Keys],
+			Values					= _unitConverter.UnitTable.Keys.ToArray(),
 			ExcludeValue			= UnitEntry.Name
 		});
 		ValidateName();
@@ -103,7 +103,7 @@ public partial class UnitEntryViewModel : ObservableObject
 		DefaultSymbol.Validations.Add(new IsNotDuplicateStringRule
 		{
 			ValidationMessage		= "The value is already in use.",
-			Values					= [.. _unitConverter.SymbolTable.Keys],
+			Values					= _unitConverter.SymbolTable.Keys.ToArray(),
 			ExcludeValue			= UnitEntry.DefaultSymbol
 		});
 		ValidateDefaultSymbol();
@@ -111,7 +111,7 @@ public partial class UnitEntryViewModel : ObservableObject
 		AlternateSymbol.Validations.Add(new IsNotDuplicateStringRule
 		{
 			ValidationMessage		= "The value is already in use.",
-			Values					= [.. _unitConverter.SymbolTable.Keys],
+			Values					= _unitConverter.SymbolTable.Keys.ToArray(),
 			ExcludeValue			= UnitEntry.AlternateSymbol
 		});
 		ValidateAlternateSymbol();
