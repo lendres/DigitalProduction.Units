@@ -54,7 +54,7 @@ public partial class UnitsGroupView : DigitalProductionMainPage
 
 	async void OnDelete(object sender, EventArgs eventArgs)
 	{
-		bool result = await DisplayAlert("Delete", "Delete the selected item, do you wish to continue?", "Yes", "No");
+		bool result = await DisplayAlertAsync("Delete", "Delete the selected item, do you wish to continue?", "Yes", "No");
 
 		if (result)
 		{
