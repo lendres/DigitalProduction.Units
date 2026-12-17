@@ -5,7 +5,6 @@ using DigitalProduction.Units;
 
 namespace DigitalProduction.Units.Maui;
 
-[XamlCompilation(XamlCompilationOptions.Compile)]
 public partial class UnitsGroupView : DigitalProductionMainPage
 {
 	#region Fields
@@ -27,7 +26,7 @@ public partial class UnitsGroupView : DigitalProductionMainPage
 
 	#region Event Handlers
 	
-	async void OnNew(object sender, EventArgs eventArgs)
+	async void OnNew(object? sender, EventArgs eventArgs)
 	{
 		UnitEntryViewModel  viewModel	= new(_viewModel.UnitGroup!, _viewModel.UnitConverter!);
 		UnitEntryView       view		= new(viewModel);
@@ -39,7 +38,7 @@ public partial class UnitsGroupView : DigitalProductionMainPage
 		}
 	}
 
-	async void OnEdit(object sender, EventArgs eventArgs)
+	async void OnEdit(object? sender, EventArgs eventArgs)
 	{
 		UnitEntry			unitEntry	= new(_viewModel.SelectedItem!);
 		UnitEntryViewModel  viewModel	= new(unitEntry, _viewModel.UnitGroup!, _viewModel.UnitConverter!);
@@ -52,7 +51,7 @@ public partial class UnitsGroupView : DigitalProductionMainPage
 		}
 	}
 
-	async void OnDelete(object sender, EventArgs eventArgs)
+	async void OnDelete(object? sender, EventArgs eventArgs)
 	{
 		bool result = await DisplayAlertAsync("Delete", "Delete the selected item, do you wish to continue?", "Yes", "No");
 

@@ -25,7 +25,7 @@ public partial class UnitsGroupsView : DigitalProductionMainPage
 
 	#region Event Handlers
 	
-	async void OnNew(object sender, EventArgs eventArgs)
+	async void OnNew(object? sender, EventArgs eventArgs)
 	{
 		System.Diagnostics.Debug.Assert(_viewModel.UnitConverter != null);
 
@@ -43,12 +43,12 @@ public partial class UnitsGroupsView : DigitalProductionMainPage
 		}
 	}
 
-	async void OnEdit(object sender, EventArgs eventArgs)
+	async void OnEdit(object? sender, EventArgs eventArgs)
 	{
 		await Edit(_viewModel.SelectedItem);
 	}
 
-    async void OnRename(object sender, EventArgs eventArgs)
+    async void OnRename(object? sender, EventArgs eventArgs)
     {
         System.Diagnostics.Debug.Assert(_viewModel.UnitConverter != null);
 
@@ -83,7 +83,7 @@ public partial class UnitsGroupsView : DigitalProductionMainPage
 		
 	}
 
-	async void OnDelete(object sender, EventArgs eventArgs)
+	async void OnDelete(object? sender, EventArgs eventArgs)
 	{
 		bool result = await DisplayAlertAsync("Delete", "Delete the selected item, do you wish to continue?", "Yes", "No");
 

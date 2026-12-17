@@ -8,22 +8,22 @@
 	xmlns:local="clr-namespace:UnitsConversionDemo">
 
     <!-- Flyout Buttons -->
-	<FontImage 
+	<FontImageSource
 		x:Key="TabOneInactive"
 		FontFamily="FontAwesome"
 		Color="{StaticResource Inactive}"
 		Glyph="{x:Static local:IconFont.Vial}"/>
-	<FontImage
+	<FontImageSource
 		x:Key="TabOneActive"
 		FontFamily="FontAwesome"
 		Color="{StaticResource Active}"
 		Glyph="{x:Static local:IconFont.Vial}"/>
-	<FontImage
+	<FontImageSource
 		x:Key="TabTwoInactive"
 		FontFamily="FontAwesome"
 		Color="{StaticResource Inactive}"
 		Glyph="{x:Static local:IconFont.Pen}"/>
-	<FontImage
+	<FontImageSource
 		x:Key="TabTwoActive"
 		FontFamily="FontAwesome"
 		Color="{StaticResource Active}"

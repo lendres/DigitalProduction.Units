@@ -17,7 +17,7 @@ public partial class EditMainView : ContentPage
 
 	#region Events
 
-	async void OnBrowseForInputFile(object sender, EventArgs eventArgs)
+	async void OnBrowseForInputFile(object? sender, EventArgs eventArgs)
 	{
 		PickOptions pickOptions = new() { PickerTitle="Select an Input File"};
 		FileResult? result      = await BrowseForFile(pickOptions);
@@ -28,7 +28,7 @@ public partial class EditMainView : ContentPage
 		}
 	}
 
-	async void OnBrowseOutputDirectory(object sender, EventArgs eventArgs)
+	async void OnBrowseOutputDirectory(object? sender, EventArgs eventArgs)
 	{
 		CancellationToken cancellationToken = new();
 		FolderPickerResult folderResult = await FolderPicker.PickAsync(OutputDirectoryEntry.Text, cancellationToken);
@@ -52,7 +52,7 @@ public partial class EditMainView : ContentPage
 		return null;
 	}
 
-	async void OnSubmit(object sender, EventArgs eventArgs)
+	async void OnSubmit(object? sender, EventArgs eventArgs)
 	{
 		EditMainViewModel? viewModel = BindingContext as EditMainViewModel;
 		System.Diagnostics.Debug.Assert(viewModel != null);

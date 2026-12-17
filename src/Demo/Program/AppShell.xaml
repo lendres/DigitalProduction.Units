@@ -25,7 +25,7 @@
 					x:DataType="FlyoutItem"
 					Text="{Binding Title}"
 					FontAttributes="Bold"
-					FontSize="Small"
+					FontSize="12"
 					HorizontalOptions="Fill"
 					VerticalTextAlignment="Start"
 					HorizontalTextAlignment="Center"/>
