@@ -59,7 +59,7 @@ public partial class EditMainView : ContentPage
 		
 		if (!DigitalProduction.IO.Path.PathIsWritable(viewModel.OutputFileFullPath))
 		{
-			await DisplayAlert("Error", "The output file is not writable.  The path may not exist or the file may be open by another application.  Please resolve the situation or choose another file name.", "Ok");
+			await DisplayAlertAsync("Error", "The output file is not writable.  The path may not exist or the file may be open by another application.  Please resolve the situation or choose another file name.", "Ok");
 			return;
 		}
 
@@ -74,7 +74,7 @@ public partial class EditMainView : ContentPage
 		viewModel.OnSubmit();
 		if (viewModel.UnitConverter == null)
 		{
-			await DisplayAlert("Error", viewModel.Message, "Ok");
+			await DisplayAlertAsync("Error", viewModel.Message, "Ok");
 		}
 		else
 		{
