@@ -51,9 +51,9 @@
 	</ItemGroup>
 
 	<ItemGroup>
-		<PackageReference Include="CommunityToolkit.Maui" Version="17.0.0" />
-		<PackageReference Include="DigitalProduction.Maui.AppToolKit" Version="0.16.0" />
-		<PackageReference Include="Microsoft.Maui.Controls" Version="11.0.0" />
+		<PackageReference Include="CommunityToolkit.Maui" Version="18.0.0" />
+		<PackageReference Include="DigitalProduction.Maui.AppToolKit" Version="0.16.1" />
+		<PackageReference Include="Microsoft.Maui.Controls" Version="11.0.10" />
 	</ItemGroup>
 
 	<Import Project="$(MSBuildProjectDirectory)/Publishing/Assembly.props" Condition="Exists('$(MSBuildProjectDirectory)/Publishing/Assembly.props')" />
